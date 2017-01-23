@@ -97,4 +97,66 @@ The following points indicate how to extract source code, give instructions for 
 
 |Source Code Type   | Required Extension |  Mandatory/Optional | Comments   |
 | ------------- | ----------------- |  ------------------ | -------------   |
+| TXT file  | *.txt   |
+| PGM file   | *.PGM   |
+| RES file   | *.RES   |
 
+### Pre-processors for UAs/UIs
+No preprocessing required
+
+### Analyzing source code of specific technology
+No Additional information is available
+
+## 4.4 Documentation History
+* CA Ideal : this is the most common client language associated with RDBMS CA Datacom : http://www.ca.com/us/products/detail/ca-ideal.aspx
+* SGBD Datacom : nom called CA Datacom/DB : http://www.ca.com/us/opscenter/ca-datacom.aspx
+* Full history : http://en.wikipedia.org/wiki/DATACOM/DB
+
+# 5. What results can be expected
+Once the Extension has been used in the CAST AIP analysis/snapshot process, this sections describes the typical outputs, results that can be expected, depending on the extension type. It present, the typical outputs, objects and links in case of extension of technology coverage that can be displayed in CAST Enlighten.
+
+## 5.1 Outputs
+Once the analysis/snapshot generation has completed with the preprocessed code. The following objects, links will be available in CAST Enlighten/TCC.
+
+## 5.2 Objects
+The following objects will be displayed in CAST Enlighten.
+
+* WORKING DATA
+* PARAMETER DATA
+* PROCEDURE DATA
+* IDEAL PROCEDURE
+* IDEAL PROGRAM DECLARATION
+* DATA VIEW DECLARATION
+* IDEAL DATA VIEW
+* DATA VIEW COLUMN
+
+## 5.3 Links
+Information is currently unavailable
+
+## 5.4 Quality Rules
+No Quality Model
+
+# 6. Known Limitations
+Nothing specific 
+
+## 6.1 Limitations
+This profile can be used only for FP analysis
+
+## 6.2 Possible Evolutions
+No planned activities
+
+# 7. Components Present in the Package
+The following list indicates all the elements/components of the technical package.
+* IdealMetaModel.xml : This file contains information that the Universal Analyzer uses when analyzing the source code of your language - this includes:
+  * Object definition (what objects will be identified, will they be stored in the CAST Analysis Service, can they be displayed in CAST Enlighten…)
+  * Link definition (what links will be identified, will they be stored in the CAST Analysis Service, can they be displayed in CAST Enlighten…)
+* IdealLanguagePattern.xml : This file contains the information about how to actually analyze the language. To define how to analyze a language, you need to define the following elements in the file:
+  * Where the language starts/stops in a file; useful when several languages are mixed together in a file
+  * How comments are defined
+  * How strings are defined
+  * All the reserved keywords
+  * All the types of objects and the patterns used to find these objects in the source code
+  * Embedded SQL (if it exists) start and end tags
+
+# 8. Version of Documentation Used
+Version 2.1 of "Extension - Template description page" is used for this document.
