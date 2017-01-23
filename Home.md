@@ -1,0 +1,100 @@
+Welcome to the CA-Ideal-Extension-Description-Page wiki!
+
+>Target audience: This document is to be used in the use of Extension made available by the Community of CAST Users 'CA Ideal Extension' by IT professionals experienced in operating CAST AIP platform for Application analysis.
+
+***
+
+>Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.
+
+# 1. Description
+The Extension should be used in the following situations:
+AI Admins who need to analyze applications which uses CA Ideal mainframe application development environment which provides an interface for web enablement. If your application contains CA Ideal  source code and you want to view these object types and their links with other objects, then you should install this extension.
+
+## 1.1 Version
+The table below indicates the current version of the Extension and history of versions.
+
+* Version: 1.0.0
+* Date: 15 Sep 2016 
+* Key notes: Base version
+
+## 1.2 Use Cases
+The Extension is covering the following use cases: please indicate here the Use cases of the Extension.
+In particular, in case of UA / UI, extension of technology coverage, please fill in the table below:
+
+* Technology: CA
+* Techno type: 
+* KD: Yes
+* FP count: Yes
+* Sizing: Yes
+* Quality: No
+
+# 2. Compatibility
+
+## 2.1 CAST AIP Compatibility
+The following table gives the list of CAST AIP configurations where the Extension has been implemented:
+
+|CAST AIP Release   | Has previously worked |  In version of Extension |
+| ------------- | ----------------- |  ------------------ | -------------   |
+| 8.0   | Yes   | Current version (V1.0.0)   |
+| 8.1   | Yes   | Current version (V1.0.0)   |
+| Quality Rules   | No   | 
+
+## 2.2 Other Technology Compatibility
+No additional information is available.
+
+## 2.3 Recent Implementation
+
+* Date: December 2014
+* Cast version: 7.3.x
+* Extension version: v1.0.0
+* Key notes: current version(v1.0.0)
+
+# 3. Prerequisites & Installation
+
+## 3.1 Prerequisites
+The following table gives the complete list of technical prerequisites to be met before installing the Extension:
+* An installation of any compatible release of CAST AIP (see table above)
+
+## 3.2. Installation Instructions
+* Download the extension from CAST Extension Downloader
+  * The CAST Extension Downloader is provided along with the CAST Installation
+* Install with CAST Server Manager
+  * Installing an extension with new CAST Schemas
+    * Launch CAST Server Manager from windows start menu and connect to the CAST Storage Service or commercial RDBMS that   is hosting your existing CAST schemas.
+    * Click Schema Installation or Database Installation on the toolbar
+    * Select either Application Analytics platform installation or Additional Analysis platform as per your requirements, then click Next.
+    * If you have downloaded any extensions with the CAST Extension Downloader (i.e. you have extensions located in %PROGRAMDATA%\CAST\CAST\Extensions), you will see Select Extension to Install view
+    * You now need to choose the Version you would like to install with CAST Server Manager. To do so use the drop down list in the Version column
+    * Once extension is selected for installation, click the Next button to continue.
+    * The CAST schema installation options will now be displayed.
+    * Click to Proceed to start the installation.
+    * On completion of the CAST schema installation process, your chosen extensions will also have been installed
+* Installing an extension with existing CAST schemas
+  * Launch CAST Server Manager from the Windows Start menu and connect to the CAST Storage Service or commercial RDBMS that is hosting your existing CAST schemas.
+  * Existing CAST schemas are listed in the CAST Server Manager window - if they have been installed as a "combined" installation (i.e. all at the same time) then they will be grouped together. Schemas that have been installed separately, will be listed separately.
+  * You must install the extensions to all the schemas used by your target Application
+Simply right click the "combined group" schema and then select Manage Extensions, you will see Select Extension to Install view
+  * You now need to choose the Version you would like to install with CAST Server Manager. To do so use the drop down list in the Version column
+  * Once extension is selected for installation, click the Next button to continue
+  * The CAST schema installation options will now be displayed
+  * Click to Proceed to start the installation
+  * On completion of the CAST schema installation process, your chosen extensions will also have been installed
+
+# 4. How to use
+## 4.1 Features and Environment
+* Package and deliver your application (that includes source code which uses CA Ideal) in the exact same way as you always have
+* Once the extension is installed, no further configuration changes are required before you can package your source code
+* Analyze your delivered application CA Ideal source code in the CAST Management Studio by creating a user defined UA job by Selecting CA Ideal from the technology list 
+ 
+## 4.2 Analysis Strategy
+To analyze CA Ideal files Create a user defined UA job by Selecting Ideal from the technology list. 
+
+## 4.3 Extension of Technology Coverage, with UA/UI
+In case of UA/UI, the Extension is extending technology coverage for CAST operations. The specifics below indicate how to operate such Extension.
+
+### Packaging and delivering source code of specific technology
+The following points indicate how to extract source code, give instructions for source code delivery, all elements that are to be given to a technology Subject Matter Expert who has access and authorizations to source code repositories:
+
+|Source Code Type   | Required Extension |  Mandatory/Optional | Comments   |
+| ------------- | ----------------- |  ------------------ | -------------   |
+
