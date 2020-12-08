@@ -9,7 +9,7 @@ Welcome to the CA-Ideal-Extension-Description-Page wiki!
 ## Instructions for AIP Console before 1.17
  Onboarding apps using UA nor UI profiles is not supported. The reason is identical: the common mechanism of all our analyzers including UA/UI based relies on Analysis Units (AU). As of now Console doesn't allow the creation of such AUs manually. It relies exclusively on Discoverers that create the AU automatically. Discoverers for UA/UI don't exist yet. 
 
-For AIP Console >= 1.17, the above is no more true.
+For AIP Console >= 1.17, the above is no more true. The limitation has been waived.     
 See [Console 1.17 RN - Support for custom/User Community extensions using "Universal Analyzer" technology](https://doc.castsoftware.com/display/AIPCONSOLE/1.17#id-1.17-Supportforcustom/UserCommunityextensionsusing%22UniversalAnalyzer%22technology)
 
 # 1. Description
@@ -59,7 +59,7 @@ No additional information is available.
 # 3. Prerequisites & Installation
 
 ## 3.1 Prerequisites
-The following table gives the complete list of technical prerequisites to be met before installing the Extension:
+The following table gives the complete list of technical prerequisites to be met before installing the extension:
 * An installation of any compatible release of CAST AIP (see table above)
 
 ## 3.2. Installation Instructions
@@ -103,8 +103,8 @@ In case of UA/UI, the Extension is extending technology coverage for CAST opera
 The following points indicate how to extract source code, give instructions for source code delivery, all elements that are to be given to a technology Subject Matter Expert who has access and authorizations to source code repositories:
 
 |Source Code Type   | Required Extension |  Mandatory/Optional | Comments   |
-| ------------- | ----------------- |  ------------------ | -------------   |
-| PGM file      | *.PGM             | M                   | CA Ideal programs (1 source file per program) |
+| ----------------- | ----------------- |  ------------------ | -------------   |
+| CA Ideal programs | *.PGM             | M                   | 1 source file per program |
 
 ### Pre-processors for UAs/UIs
 No preprocessing required
@@ -113,8 +113,8 @@ No preprocessing required
 No Additional information is available
 
 ## 4.4 Documentation History
-* CA Ideal : this is the most common client language associated with RDBMS CA Datacom : http://www.ca.com/us/products/detail/ca-ideal.aspx
-* SGBD Datacom : nom called CA Datacom/DB : http://www.ca.com/us/opscenter/ca-datacom.aspx
+* CA Ideal : this is the most common client language associated with DBMS CA Datacom : http://www.ca.com/us/products/detail/ca-ideal.aspx
+* SGBD Datacom : now called CA Datacom DB : https://www.broadcom.com/products/mainframe/databases-database-mgmt/datacom
 * Full history : http://en.wikipedia.org/wiki/DATACOM/DB
 
 # 5. What results can be expected
