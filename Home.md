@@ -6,8 +6,11 @@ Welcome to the CA-Ideal-Extension-Description-Page wiki!
 
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.
 
-## Instructions for AIP Console
+## Instructions for AIP Console before 1.17
  Onboarding apps using UA nor UI profiles is not supported. The reason is identical: the common mechanism of all our analyzers including UA/UI based relies on Analysis Units (AU). As of now Console doesn't allow the creation of such AUs manually. It relies exclusively on Discoverers that create the AU automatically. Discoverers for UA/UI don't exist yet. 
+
+For AIP Console >= 1.17, the above is no more true.
+See [Console 1.17 RN - Support for custom/User Community extensions using "Universal Analyzer" technology](https://doc.castsoftware.com/display/AIPCONSOLE/1.17#id-1.17-Supportforcustom/UserCommunityextensionsusing%22UniversalAnalyzer%22technology)
 
 # 1. Description
 The Extension should be used in the following situations:
@@ -24,11 +27,11 @@ The table below indicates the current version of the Extension and history of v
 The Extension is covering the following use cases: please indicate here the Use cases of the Extension.
 In particular, in case of UA / UI, extension of technology coverage, please fill in the table below:
 
-* Technology: CA
-* Techno type: 
+* Technology: CA Ideal
+* Techno type: language
 * KD: Yes
 * FP count: Yes
-* Sizing: Yes
+* Sizing: No
 * Quality: No
 
 # 2. Compatibility
@@ -36,21 +39,22 @@ In particular, in case of UA / UI, extension of technology coverage, please fill
 ## 2.1 CAST AIP Compatibility
 The following table gives the list of CAST AIP configurations where the Extension has been implemented:
 
-|CAST AIP Release   | Has previously worked |  In version of Extension |
-| ------------- | ----------------- |  ------------------ | -------------   |
+| CAST AIP Release   | Has previously worked |  In version of Extension |
+| ------------- | ----------------- |  -------------------------------- |
 | 8.0   | Yes   | Current version (V1.0.0)   |
 | 8.1   | Yes   | Current version (V1.0.0)   |
-| Quality Rules   | No   | 
+| 8.2   | Yes   | Current version (V1.0.0)   |
+| 8.3   | Yes   | Current version (V1.0.0)   |
+| Quality Rules   | No   |  |
 
 ## 2.2 Other Technology Compatibility
 No additional information is available.
 
 ## 2.3 Recent Implementation
 
-* Date: December 2014
-* Cast version: 7.3.x
+* Date: September 2018
+* Cast version: 8.3.x
 * Extension version: v1.0.0
-* Key notes: current version(v1.0.0)
 
 # 3. Prerequisites & Installation
 
@@ -100,9 +104,7 @@ The following points indicate how to extract source code, give instructions for 
 
 |Source Code Type   | Required Extension |  Mandatory/Optional | Comments   |
 | ------------- | ----------------- |  ------------------ | -------------   |
-| TXT file  | *.txt   |
-| PGM file   | *.PGM   |
-| RES file   | *.RES   |
+| PGM file      | *.PGM             | M                   | CA Ideal programs (1 source file per program) |
 
 ### Pre-processors for UAs/UIs
 No preprocessing required
