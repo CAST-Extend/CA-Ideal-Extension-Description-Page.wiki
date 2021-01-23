@@ -14,7 +14,9 @@ See [Console 1.17 RN - Support for custom/User Community extensions using "Unive
 
 # 1. Description
 The Extension should be used in the following situations:
-AI Admins who need to analyze applications which uses CA Ideal mainframe application development environment which provides an interface for web enablement. If your application contains CA Ideal  source code and you want to view these object types and their links with other objects, then you should install this extension.
+When you Ideal / Datacom application is very old, i.e. the program source files don't use the `-> PROGRAM` tag, but directly `<<MAIN>> PROCEDURE`.    
+OTOH, you should use the alternate extension, [CA Ideal and CA Datacom](https://extend.castsoftware.com/#/extension?id=com.castsoftware.uc.ca.ideal.and.datacom&version=latest), for source code compliant with newer syntax, illustrated at [CA Ideal Program sample source file](https://github.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/wiki#ca-ideal-program-sample-source-file).   
+
 
 ## 1.1 Version
 The table below indicates the current version of the Extension and history of versions.
@@ -27,7 +29,7 @@ The table below indicates the current version of the Extension and history of v
 The Extension is covering the following use cases: please indicate here the Use cases of the Extension.
 In particular, in case of UA / UI, extension of technology coverage, please fill in the table below:
 
-* Technology: CA Ideal
+* Technology: CA Ideal (ADR Ideal)
 * Techno type: language
 * KD: Yes
 * FP count: Yes
@@ -63,35 +65,13 @@ The following table gives the complete list of technical prerequisites to be me
 * An installation of any compatible release of CAST AIP (see table above)
 
 ## 3.2. Installation Instructions
-* Download the extension from CAST Extension Downloader
-  * The CAST Extension Downloader is provided along with the CAST Installation
-* Install with CAST Server Manager
-  * Installing an extension with new CAST Schemas
-    * Launch CAST Server Manager from windows start menu and connect to the CAST Storage Service or commercial RDBMS that   is hosting your existing CAST schemas.
-    * Click Schema Installation or Database Installation on the toolbar
-    * Select either Application Analytics platform installation or Additional Analysis platform as per your requirements, then click Next.
-    * If you have downloaded any extensions with the CAST Extension Downloader (i.e. you have extensions located in %PROGRAMDATA%\CAST\CAST\Extensions), you will see Select Extension to Install view
-    * You now need to choose the Version you would like to install with CAST Server Manager. To do so use the drop down list in the Version column
-    * Once extension is selected for installation, click the Next button to continue.
-    * The CAST schema installation options will now be displayed.
-    * Click to Proceed to start the installation.
-    * On completion of the CAST schema installation process, your chosen extensions will also have been installed
-* Installing an extension with existing CAST schemas
-  * Launch CAST Server Manager from the Windows Start menu and connect to the CAST Storage Service or commercial RDBMS that is hosting your existing CAST schemas.
-  * Existing CAST schemas are listed in the CAST Server Manager window - if they have been installed as a "combined" installation (i.e. all at the same time) then they will be grouped together. Schemas that have been installed separately, will be listed separately.
-  * You must install the extensions to all the schemas used by your target Application
-Simply right click the "combined group" schema and then select Manage Extensions, you will see Select Extension to Install view
-  * You now need to choose the Version you would like to install with CAST Server Manager. To do so use the drop down list in the Version column
-  * Once extension is selected for installation, click the Next button to continue
-  * The CAST schema installation options will now be displayed
-  * Click to Proceed to start the installation
-  * On completion of the CAST schema installation process, your chosen extensions will also have been installed
+See AIP documentation.   
 
 # 4. How to use
 ## 4.1 Features and Environment
-* Package and deliver your application (that includes source code which uses CA Ideal) in the exact same way as you always have
+* Package and deliver your application (that includes source code which for CA Ideal) in the exact same way as you always have
 * Once the extension is installed, no further configuration changes are required before you can package your source code
-* Analyze your delivered application CA Ideal source code in the CAST Management Studio by creating a user defined UA job by Selecting CA Ideal from the technology list 
+* Analyze your delivered application CA Ideal source code in the CAST Management Studio by creating a user-defined UA job by Selecting CA Ideal from the technology list 
  
 ## 4.2 Analysis Strategy
 To analyze CA Ideal files Create a user defined UA job by Selecting Ideal from the technology list. 
@@ -105,6 +85,7 @@ The following points indicate how to extract source code, give instructions for 
 |Source Code Type   | Required Extension |  Mandatory/Optional | Comments   |
 | ----------------- | ----------------- |  ------------------ | -------------   |
 | CA Ideal programs | *.PGM             | M                   | 1 source file per program |
+| CA Ideal resources| *.RES             | M                   | 1 source file per program |
 
 ### Pre-processors for UAs/UIs
 No preprocessing required
