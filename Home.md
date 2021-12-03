@@ -6,11 +6,6 @@ Welcome to the CA-Ideal-Extension-Description-Page wiki!
 
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.
 
-## Instructions for AIP Console before 1.17
- Onboarding apps using UA nor UI profiles is not supported. The reason is identical: the common mechanism of all our analyzers including UA/UI based relies on Analysis Units (AU). As of now Console doesn't allow the creation of such AUs manually. It relies exclusively on Discoverers that create the AU automatically. Discoverers for UA/UI don't exist yet. 
-
-For AIP Console >= 1.17, the above is no more true. The limitation has been waived.     
-See [Console 1.17 RN - Support for custom/User Community extensions using "Universal Analyzer" technology](https://doc.castsoftware.com/display/AIPCONSOLE/1.17#id-1.17-Supportforcustom/UserCommunityextensionsusing%22UniversalAnalyzer%22technology)
 
 # 1. Description
 The Extension should be used in the following situations:
