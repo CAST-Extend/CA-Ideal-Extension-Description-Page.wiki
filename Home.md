@@ -141,3 +141,12 @@ The following list indicates all the elements/components of the technical packag
 
 # 8. Version of Documentation Used
 Version 2.1 of "Extension - Template description page" is used for this document.
+
+<a name="rn"></a>
+# Release Note
+
+## Version 1.0.0 Release Notes
+* Initial version created by Cast Labs Community.
+
+## Version 1.0.1 Release Notes
+* Added linux compatability
