@@ -9,7 +9,10 @@ Welcome to the CA-Ideal-Extension-Description-Page wiki!
 
 # 1. Description
 The Extension should be used in the following situations:
-When you Ideal / Datacom application is very old, i.e. the program source files don't use the `-> PROGRAM` tag, but directly `<<MAIN>> PROCEDURE`.    
+When you CA-Ideal source code comes from an extraction of just the procedure component, an online DISPLAY or edit listing, or a site's own export tooling., i.e. the program source files don't use the `-> PROGRAM` tag, but directly `<<MAIN>> PROCEDURE`. 
+This is only the procedure section (PDL) of a program, with no identification header and no component markers.
+The name in <<…>> is any label the programmer chose. By convention the first procedure is named after the program (<<IPD0112>>) or <<MAIN>>.
+   
 OTOH, you should use the alternate extension, [CA Ideal and CA Datacom](https://extend.castsoftware.com/#/extension?id=com.castsoftware.uc.ca.ideal.and.datacom&version=latest), for source code compliant with newer syntax, illustrated at [CA Ideal Program sample source file](https://github.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/wiki#ca-ideal-program-sample-source-file).   
 
 
